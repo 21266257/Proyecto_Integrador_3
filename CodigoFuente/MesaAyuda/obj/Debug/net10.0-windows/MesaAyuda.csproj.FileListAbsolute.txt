@@ -35,3 +35,22 @@ C:\Users\yaelz\Downloads\Proyecto_integrador\proyecto_integrador_3\Proyecto_Inte
 C:\Users\yaelz\Downloads\Proyecto_integrador\proyecto_integrador_3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.genruntimeconfig.cache
 C:\Users\yaelz\Downloads\Proyecto_integrador\proyecto_integrador_3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\ref\MesaAyuda.dll
 C:\Users\yaelz\Downloads\Proyecto_integrador\proyecto_integrador_3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.csproj.Up2Date
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\bin\Debug\net10.0-windows\MesaAyuda.exe
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\bin\Debug\net10.0-windows\MesaAyuda.deps.json
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\bin\Debug\net10.0-windows\MesaAyuda.runtimeconfig.json
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\bin\Debug\net10.0-windows\MesaAyuda.runtimeconfig.dev.json
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\bin\Debug\net10.0-windows\MesaAyuda.dll
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\bin\Debug\net10.0-windows\MesaAyuda.pdb
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.MesaAyuda.resources
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.csproj.GenerateResource.cache
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.AssemblyInfoInputs.cache
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.AssemblyInfo.cs
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.csproj.CoreCompileInputs.cache
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.sourcelink.json
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.dll
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\refint\MesaAyuda.dll
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.pdb
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.genruntimeconfig.cache
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\ref\MesaAyuda.dll
+C:\Users\pablo\Desktop\proyecto 3\Proyecto_Integrador_3\CodigoFuente\MesaAyuda\obj\Debug\net10.0-windows\MesaAyuda.csproj.Up2Date
