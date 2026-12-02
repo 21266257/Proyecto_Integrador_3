@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MesaAyuda")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+304464b51b9a221d1d34272248840e575716f343")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cbc4e34975df9edaef45b870056513c732e543b6")]
 [assembly: System.Reflection.AssemblyProductAttribute("MesaAyuda")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MesaAyuda")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

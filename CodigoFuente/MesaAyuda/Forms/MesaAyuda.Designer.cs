@@ -150,8 +150,8 @@
         private TextBox txtDatoExtra;
         private ComboBox cmbTipo;
         private ComboBox cmbPrioridad;
-        private Button button1;
-        private Button button2;
+        private Button btnRegistrar;
+        private Button btnBuscar;
         private Button btnLimpiar;
         private DataGridView dgvTickets;
     }
