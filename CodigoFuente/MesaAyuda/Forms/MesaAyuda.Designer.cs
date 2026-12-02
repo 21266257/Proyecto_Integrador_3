@@ -34,11 +34,15 @@
             txtDatoExtra = new TextBox();
             cmbTipo = new ComboBox();
             cmbPrioridad = new ComboBox();
-            this.btnRegistrar = new Button();
-            this.btnBuscar = new Button();
+            btnRegistrar = new Button();
+            btnBuscar = new Button();
             btnLimpiar = new Button();
             dgvTickets = new DataGridView();
+            lblEstado = new StatusStrip();
+            panel1 = new Panel();
+            label1 = new Label();
             ((System.ComponentModel.ISupportInitialize)dgvTickets).BeginInit();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // txtFolio
@@ -87,21 +91,21 @@
             // 
             // btnRegistrar
             // 
-            this.btnRegistrar.Location = new Point(59, 335);
-            this.btnRegistrar.Name = "btnRegistrar";
-            this.btnRegistrar.Size = new Size(109, 27);
-            this.btnRegistrar.TabIndex = 6;
-            this.btnRegistrar.Text = "Registrar Ticket";
-            this.btnRegistrar.UseVisualStyleBackColor = true;
+            btnRegistrar.Location = new Point(59, 335);
+            btnRegistrar.Name = "btnRegistrar";
+            btnRegistrar.Size = new Size(109, 27);
+            btnRegistrar.TabIndex = 6;
+            btnRegistrar.Text = "Registrar Ticket";
+            btnRegistrar.UseVisualStyleBackColor = true;
             // 
             // btnBuscar
             // 
-            this.btnBuscar.Location = new Point(202, 335);
-            this.btnBuscar.Name = "btnBuscar";
-            this.btnBuscar.Size = new Size(118, 27);
-            this.btnBuscar.TabIndex = 7;
-            this.btnBuscar.Text = "Buscar Por Folio";
-            this.btnBuscar.UseVisualStyleBackColor = true;
+            btnBuscar.Location = new Point(202, 335);
+            btnBuscar.Name = "btnBuscar";
+            btnBuscar.Size = new Size(118, 27);
+            btnBuscar.TabIndex = 7;
+            btnBuscar.Text = "Buscar Por Folio";
+            btnBuscar.UseVisualStyleBackColor = true;
             // 
             // btnLimpiar
             // 
@@ -120,24 +124,57 @@
             dgvTickets.Size = new Size(186, 95);
             dgvTickets.TabIndex = 9;
             // 
+            // lblEstado
+            // 
+            lblEstado.Location = new Point(0, 559);
+            lblEstado.Name = "lblEstado";
+            lblEstado.Size = new Size(944, 22);
+            lblEstado.TabIndex = 10;
+            lblEstado.Text = "Listo";
+            // 
+            // panel1
+            // 
+            panel1.Controls.Add(label1);
+            panel1.Dock = DockStyle.Top;
+            panel1.Location = new Point(0, 0);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(944, 64);
+            panel1.TabIndex = 11;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(3, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(91, 15);
+            label1.TabIndex = 0;
+            label1.Text = "Mesa de Ayuda ";
+            // 
             // MesaAyuda
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            BackColor = SystemColors.ActiveCaption;
+            ClientSize = new Size(944, 581);
+            Controls.Add(panel1);
+            Controls.Add(lblEstado);
             Controls.Add(dgvTickets);
             Controls.Add(btnLimpiar);
-            Controls.Add(this.btnBuscar);
-            Controls.Add(this.btnRegistrar);
+            Controls.Add(btnBuscar);
+            Controls.Add(btnRegistrar);
             Controls.Add(cmbPrioridad);
             Controls.Add(cmbTipo);
             Controls.Add(txtDatoExtra);
             Controls.Add(txtTitulo);
             Controls.Add(txtDescripcion);
             Controls.Add(txtFolio);
+            MinimumSize = new Size(960, 620);
             Name = "MesaAyuda";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Mesa de Ayuda";
             ((System.ComponentModel.ISupportInitialize)dgvTickets).EndInit();
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -154,5 +191,8 @@
         private Button btnBuscar;
         private Button btnLimpiar;
         private DataGridView dgvTickets;
+        private StatusStrip lblEstado;
+        private Panel panel1;
+        private Label label1;
     }
 }
