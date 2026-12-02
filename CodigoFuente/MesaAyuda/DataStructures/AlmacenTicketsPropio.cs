@@ -80,5 +80,15 @@ namespace MesaAyuda.DataStructures
             Array.Resize(ref _arregloBase, nuevaCapacidad);
             Array.Resize(ref _indiceFolios, nuevaCapacidad);
         }
+        private void InsertarIndiceOrdenado(IndiceFolio nuevoIndice)
+        {
+            int i = _cantidad - 1;
+            while (i >= 0 && _indiceFolios[i].CompareTo(nuevoIndice) > 0)
+            {
+                _indiceFolios[i + 1] = _indiceFolios[i];
+                i--;
+            }
+            _indiceFolios[i + 1] = nuevoIndice;
+        }
     }
 }
