@@ -41,13 +41,17 @@
             lblEstado = new StatusStrip();
             panel1 = new Panel();
             label1 = new Label();
+            tableLayoutPanel1 = new TableLayoutPanel();
+            label2 = new Label();
+            label3 = new Label();
             ((System.ComponentModel.ISupportInitialize)dgvTickets).BeginInit();
             panel1.SuspendLayout();
+            tableLayoutPanel1.SuspendLayout();
             SuspendLayout();
             // 
             // txtFolio
             // 
-            txtFolio.Location = new Point(84, 49);
+            txtFolio.Location = new Point(84, 70);
             txtFolio.Name = "txtFolio";
             txtFolio.Size = new Size(200, 23);
             txtFolio.TabIndex = 0;
@@ -76,7 +80,7 @@
             // cmbTipo
             // 
             cmbTipo.FormattingEnabled = true;
-            cmbTipo.Location = new Point(363, 58);
+            cmbTipo.Location = new Point(362, 70);
             cmbTipo.Name = "cmbTipo";
             cmbTipo.Size = new Size(191, 23);
             cmbTipo.TabIndex = 4;
@@ -144,11 +148,47 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(3, 9);
+            label1.Location = new Point(421, 23);
             label1.Name = "label1";
             label1.Size = new Size(91, 15);
             label1.TabIndex = 0;
             label1.Text = "Mesa de Ayuda ";
+            // 
+            // tableLayoutPanel1
+            // 
+            tableLayoutPanel1.ColumnCount = 2;
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 49.89407F));
+            tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50.10593F));
+            tableLayoutPanel1.Controls.Add(label3, 1, 0);
+            tableLayoutPanel1.Controls.Add(label2, 0, 0);
+            tableLayoutPanel1.Dock = DockStyle.Fill;
+            tableLayoutPanel1.Location = new Point(0, 64);
+            tableLayoutPanel1.Name = "tableLayoutPanel1";
+            tableLayoutPanel1.RowCount = 2;
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 98.3838348F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 1.61616158F));
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
+            tableLayoutPanel1.Size = new Size(944, 495);
+            tableLayoutPanel1.TabIndex = 12;
+            tableLayoutPanel1.Paint += tableLayoutPanel1_Paint;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(3, 0);
+            label2.Name = "label2";
+            label2.Size = new Size(38, 15);
+            label2.TabIndex = 0;
+            label2.Text = "label2";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(474, 0);
+            label3.Name = "label3";
+            label3.Size = new Size(38, 15);
+            label3.TabIndex = 1;
+            label3.Text = "label3";
             // 
             // MesaAyuda
             // 
@@ -156,6 +196,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ActiveCaption;
             ClientSize = new Size(944, 581);
+            Controls.Add(tableLayoutPanel1);
             Controls.Add(panel1);
             Controls.Add(lblEstado);
             Controls.Add(dgvTickets);
@@ -175,6 +216,8 @@
             ((System.ComponentModel.ISupportInitialize)dgvTickets).EndInit();
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
+            tableLayoutPanel1.ResumeLayout(false);
+            tableLayoutPanel1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -194,5 +237,8 @@
         private StatusStrip lblEstado;
         private Panel panel1;
         private Label label1;
+        private TableLayoutPanel tableLayoutPanel1;
+        private Label label2;
+        private Label label3;
     }
 }
