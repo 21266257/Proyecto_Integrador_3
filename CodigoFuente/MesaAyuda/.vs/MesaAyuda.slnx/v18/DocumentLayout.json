@@ -1,33 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\",
+  "WorkspaceRootPath": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\yaelz\\downloads\\proyecto_integrador\\proyecto_integrador_3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\datastructures\\listasimpleordenada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\pablo\\desktop\\proyecto 3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\models\\ticketsoporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|solutionrelative:models\\ticketsoporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\pablo\\desktop\\proyecto 3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\datastructures\\listasimpleordenada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|solutionrelative:datastructures\\listasimpleordenada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\yaelz\\downloads\\proyecto_integrador\\proyecto_integrador_3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\datastructures\\nodolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\pablo\\desktop\\proyecto 3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\datastructures\\nodolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|solutionrelative:datastructures\\nodolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\yaelz\\downloads\\proyecto_integrador\\proyecto_integrador_3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\forms\\mesaayuda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\forms\\mesaayuda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|solutionrelative:forms\\mesaayuda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\yaelz\\downloads\\proyecto_integrador\\proyecto_integrador_3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\repositories\\ticketrepositoriopropio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\pablo\\desktop\\proyecto 3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\repositories\\ticketrepositoriopropio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|solutionrelative:repositories\\ticketrepositoriopropio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\yaelz\\downloads\\proyecto_integrador\\proyecto_integrador_3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\datastructures\\listaordenadaprioridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\pablo\\desktop\\proyecto 3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\datastructures\\listaordenadaprioridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|solutionrelative:datastructures\\listaordenadaprioridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\yaelz\\downloads\\proyecto_integrador\\proyecto_integrador_3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\datastructures\\almacenticketspropio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\pablo\\desktop\\proyecto 3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\datastructures\\almacenticketspropio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|solutionrelative:datastructures\\almacenticketspropio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\yaelz\\downloads\\proyecto_integrador\\proyecto_integrador_3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|c:\\users\\pablo\\desktop\\proyecto 3\\proyecto_integrador_3\\codigofuente\\mesaayuda\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{20F1D309-B483-6C4C-E235-2319DC95E9E8}|MesaAyuda.csproj|solutionrelative:models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -38,94 +42,118 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Enums.cs",
-              "DocumentMoniker": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Models\\Enums.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Models\\Enums.cs",
               "RelativeDocumentMoniker": "Models\\Enums.cs",
-              "ToolTip": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Models\\Enums.cs",
+              "ToolTip": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Models\\Enums.cs",
               "RelativeToolTip": "Models\\Enums.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T02:21:24.629Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ListaSimpleOrdenada.cs",
-              "DocumentMoniker": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\ListaSimpleOrdenada.cs",
-              "RelativeDocumentMoniker": "DataStructures\\ListaSimpleOrdenada.cs",
-              "ToolTip": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\ListaSimpleOrdenada.cs",
-              "RelativeToolTip": "DataStructures\\ListaSimpleOrdenada.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBYAAAAPAAAAAAAAAA==",
+              "Title": "TicketSoporte.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Models\\TicketSoporte.cs",
+              "RelativeDocumentMoniker": "Models\\TicketSoporte.cs",
+              "ToolTip": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Models\\TicketSoporte.cs",
+              "RelativeToolTip": "Models\\TicketSoporte.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T04:19:29.277Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-03T04:43:24.886Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "NodoLista.cs",
-              "DocumentMoniker": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\NodoLista.cs",
-              "RelativeDocumentMoniker": "DataStructures\\NodoLista.cs",
-              "ToolTip": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\NodoLista.cs",
-              "RelativeToolTip": "DataStructures\\NodoLista.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Title": "ListaSimpleOrdenada.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\ListaSimpleOrdenada.cs",
+              "RelativeDocumentMoniker": "DataStructures\\ListaSimpleOrdenada.cs",
+              "ToolTip": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\ListaSimpleOrdenada.cs",
+              "RelativeToolTip": "DataStructures\\ListaSimpleOrdenada.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBYAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T04:16:18.906Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-03T04:19:29.277Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "MesaAyuda.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Forms\\MesaAyuda.cs",
-              "RelativeDocumentMoniker": "Forms\\MesaAyuda.cs",
-              "ToolTip": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Forms\\MesaAyuda.cs [Dise\u00F1o]",
-              "RelativeToolTip": "Forms\\MesaAyuda.cs [Dise\u00F1o]",
+              "Title": "NodoLista.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\NodoLista.cs",
+              "RelativeDocumentMoniker": "DataStructures\\NodoLista.cs",
+              "ToolTip": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\NodoLista.cs",
+              "RelativeToolTip": "DataStructures\\NodoLista.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T04:42:31.736Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AlmacenTicketsPropio.cs",
-              "DocumentMoniker": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\AlmacenTicketsPropio.cs",
-              "RelativeDocumentMoniker": "DataStructures\\AlmacenTicketsPropio.cs",
-              "ToolTip": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\AlmacenTicketsPropio.cs",
-              "RelativeToolTip": "DataStructures\\AlmacenTicketsPropio.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAAwF4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T04:29:50.381Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ListaOrdenadaPrioridad.cs",
-              "DocumentMoniker": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\ListaOrdenadaPrioridad.cs",
-              "RelativeDocumentMoniker": "DataStructures\\ListaOrdenadaPrioridad.cs",
-              "ToolTip": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\ListaOrdenadaPrioridad.cs",
-              "RelativeToolTip": "DataStructures\\ListaOrdenadaPrioridad.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T04:24:24.985Z"
+              "WhenOpened": "2026-12-03T04:16:18.906Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "MesaAyuda.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Forms\\MesaAyuda.cs",
+              "RelativeDocumentMoniker": "Forms\\MesaAyuda.cs",
+              "ToolTip": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Forms\\MesaAyuda.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Forms\\MesaAyuda.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:42:31.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AlmacenTicketsPropio.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\AlmacenTicketsPropio.cs",
+              "RelativeDocumentMoniker": "DataStructures\\AlmacenTicketsPropio.cs",
+              "ToolTip": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\AlmacenTicketsPropio.cs",
+              "RelativeToolTip": "DataStructures\\AlmacenTicketsPropio.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:29:50.381Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListaOrdenadaPrioridad.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\ListaOrdenadaPrioridad.cs",
+              "RelativeDocumentMoniker": "DataStructures\\ListaOrdenadaPrioridad.cs",
+              "ToolTip": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\DataStructures\\ListaOrdenadaPrioridad.cs",
+              "RelativeToolTip": "DataStructures\\ListaOrdenadaPrioridad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:24:24.985Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "TicketRepositorioPropio.cs",
-              "DocumentMoniker": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Repositories\\TicketRepositorioPropio.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Repositories\\TicketRepositorioPropio.cs",
               "RelativeDocumentMoniker": "Repositories\\TicketRepositorioPropio.cs",
-              "ToolTip": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Repositories\\TicketRepositorioPropio.cs",
+              "ToolTip": "C:\\Users\\pablo\\Desktop\\proyecto 3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\Repositories\\TicketRepositorioPropio.cs",
               "RelativeToolTip": "Repositories\\TicketRepositorioPropio.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T03:54:24.365Z"
+              "WhenOpened": "2026-12-02T03:54:24.365Z",
+              "OwnerCaption": "%2"
             }
           ]
         }
