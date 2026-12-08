@@ -35,5 +35,22 @@ namespace MesaAyuda.Services
         {
             return _repositorio.ObtenerOrdenadosPorPrioridad();
         }
+        public bool AtenderSiguienteTicket(out TicketSoporte ticketAtendido)
+        {
+            ticketAtendido = null;
+
+            IReadOnlyList<TicketSoporte> ordenados = ListarPorPrioridad();
+            if (ordenados == null || ordenados.Count == 0)
+                return false;
+
+            // Toma el primer ticket disponible (mayor prioridad/urgencia según el orden de la lista)
+            TicketSoporte siguiente = ordenados.FirstOrDefault(t => t != null && t.Estado == EstadoTicket.Abierto);
+            if (siguiente == null)
+                return false;
+
+            siguiente.CambiarEstado(EstadoTicket.EnProgreso);
+            ticketAtendido = siguiente;
+            return true;
+        }
     }
 }

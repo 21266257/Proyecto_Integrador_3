@@ -10,5 +10,6 @@ namespace MesaAyuda.Services
         bool RegistrarTicket(TicketSoporte ticket);
         TicketSoporte ConsultarTicket(string folio);
         IReadOnlyList<TicketSoporte> ListarPorPrioridad();
+        bool AtenderSiguienteTicket(out TicketSoporte ticketAtendido);
     }
 }
