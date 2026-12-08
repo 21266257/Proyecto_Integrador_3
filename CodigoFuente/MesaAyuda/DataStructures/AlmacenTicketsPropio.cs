@@ -34,18 +34,18 @@ namespace MesaAyuda.DataStructures
             if (_cantidad == _arregloBase.Length)
                 AsegurarCapacidad();
 
+            var nuevoIndice = new IndiceFolio(ticket.Folio.Trim(), ticket);
             _arregloBase[_cantidad] = ticket;
-            _indiceFolios[_cantidad] = new IndiceFolio(ticket.Folio, ticket);
+            InsertarIndiceOrdenado(nuevoIndice);
             _cantidad++;
-
-            Array.Sort(_indiceFolios, 0, _cantidad);
             _listaPrioridad.InsertarOrdenado(ticket);
 
             return true;
         }
 
         public TicketSoporte BuscarPorFolio(string folio)
-        {
+        { 
+
             if (string.IsNullOrWhiteSpace(folio) || _cantidad == 0)
                 return null;
 
@@ -89,6 +89,65 @@ namespace MesaAyuda.DataStructures
                 i--;
             }
             _indiceFolios[i + 1] = nuevoIndice;
+        }
+        public bool EliminarPorFolio(string folio)
+        {
+            if (string.IsNullOrWhiteSpace(folio) || _cantidad == 0)
+                return false;
+
+            string folioLimpio = folio.Trim();
+
+            // 1. Buscar índice en _indiceFolios con búsqueda binaria
+            int izquierda = 0;
+            int derecha = _cantidad - 1;
+            int indiceEncontrado = -1;
+            TicketSoporte? ticketAEliminar = null;
+
+            while (izquierda <= derecha)
+            {
+                int medio = izquierda + ((derecha - izquierda) / 2);
+                int cmp = string.Compare(_indiceFolios[medio].Folio, folioLimpio, StringComparison.OrdinalIgnoreCase);
+
+                if (cmp == 0)
+                {
+                    indiceEncontrado = medio;
+                    ticketAEliminar = _indiceFolios[medio].Ticket;
+                    break;
+                }
+
+                if (cmp < 0)
+                    izquierda = medio + 1;
+                else
+                    derecha = medio - 1;
+            }
+            
+            if (indiceEncontrado == -1 || ticketAEliminar == null)
+                return false;
+
+            // 2. Desplazar elementos en _indiceFolios para no dejar huecos
+            for (int i = indiceEncontrado; i < _cantidad - 1; i++)
+            {
+                _indiceFolios[i] = _indiceFolios[i + 1];
+            }
+            _indiceFolios[_cantidad - 1] = default!;
+
+            // 3. Quitar del _arregloBase y compactar
+            int posBase = Array.IndexOf(_arregloBase, ticketAEliminar, 0, _cantidad);
+            if (posBase >= 0)
+            {
+                for (int i = posBase; i < _cantidad - 1; i++)
+                {
+                    _arregloBase[i] = _arregloBase[i + 1];
+                }
+                _arregloBase[_cantidad - 1] = default!;
+            }
+
+            _cantidad--;
+
+            // 4. Sincronizar con _listaPrioridad si tiene método de eliminación
+            // Si ListaOrdenadaPrioridad tiene Eliminar(t => string.Equals(t.Folio, folioLimpio, StringComparison.OrdinalIgnoreCase)), llámalo aquí.
+
+            return true;
         }
     }
 }
