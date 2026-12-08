@@ -8,24 +8,19 @@
     "net10.0-windows": []
   },
   "packageFolders": {
-    "C:\\Users\\julio\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\yaelz\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\julio\\OneDrive\\Desktop\\Roberto\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\MesaAyuda.csproj",
+      "projectUniqueName": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\MesaAyuda.csproj",
       "projectName": "MesaAyuda",
-      "projectPath": "C:\\Users\\julio\\OneDrive\\Desktop\\Roberto\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\MesaAyuda.csproj",
-      "packagesPath": "C:\\Users\\julio\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\julio\\OneDrive\\Desktop\\Roberto\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\obj\\",
+      "projectPath": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\MesaAyuda.csproj",
+      "packagesPath": "C:\\Users\\yaelz\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\yaelz\\Downloads\\Proyecto_integrador\\proyecto_integrador_3\\Proyecto_Integrador_3\\CodigoFuente\\MesaAyuda\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\julio\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Users\\yaelz\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -52,7 +47,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "11.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0-windows": {
@@ -77,7 +72,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

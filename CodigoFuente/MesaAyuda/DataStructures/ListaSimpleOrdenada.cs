@@ -70,5 +70,53 @@ namespace MesaAyuda.DataStructures
 
             return elementos;
         }
+        public T? Buscar(Func<T, bool> predicado)
+        {
+            if (predicado == null || _cabeza == null)
+                return default;
+
+            NodoLista<T>? actual = _cabeza;
+            while (actual != null)
+            {
+                if (actual.Valor != null && predicado(actual.Valor))
+                    return actual.Valor;
+
+                actual = actual.Siguiente;
+            }
+
+            return default;
+        }
+        public bool Eliminar(Func<T, bool> predicado)
+        {
+            if (predicado == null || _cabeza == null)
+                return false;
+
+            // Eliminar en cabeza
+            if (_cabeza.Valor != null && predicado(_cabeza.Valor))
+            {
+                _cabeza = _cabeza.Siguiente;
+                Cantidad--;
+                return true;
+            }
+
+            NodoLista<T>? anterior = _cabeza;
+            NodoLista<T>? actual = _cabeza.Siguiente;
+
+            // Eliminar en intermedio o al final
+            while (actual != null)
+            {
+                if (actual.Valor != null && predicado(actual.Valor))
+                {
+                    anterior!.Siguiente = actual.Siguiente;
+                    Cantidad--;
+                    return true;
+                }
+
+                anterior = actual;
+                actual = actual.Siguiente;
+            }
+
+            return false;
+        }
     }
 }
